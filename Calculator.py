@@ -1,4 +1,4 @@
-# Basic Calculator — step-by-step friendly version
+# Basic Calculator — step-by-step 
 
 def get_number(prompt):
     while True:
